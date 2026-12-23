@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Raid Rundown
+## Notes: Pick a raid and boss, then post a brief, the full rundown or one mechanic to raid chat. Type /rr.
+## Version: 1.0.0
+## Author: ATENHARA
+## IconTexture: Interface\TargetingFrame\UI-RaidTargetingIcon_8
+## SavedVariables: RaidRundownDB
+## AddonCompartmentFunc: RaidRundown_Toggle
+
+Data.lua
+RaidRundown.lua
