@@ -17,7 +17,7 @@ It covers all 23 bosses in Hyjal Summit, Barrow Deeps and Onyxia's Lair.
 
 **Nothing happens?** Click **AddOns** on the character select screen and check that Raid Rundown is listed and ticked. If it isn't listed, the folder is in the wrong place, often one level too deep (`RaidRundown\RaidRundown`).
 
-**To update,** download the zip again and replace the folder with the game closed.
+**To update,** download the zip again, replace the folder and type `/reload` if you're in game. If anything looks wrong, restart the game.
 
 ## How to use it
 
